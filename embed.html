@@ -899,5 +899,8 @@ form.addEventListener('submit', async (ev) => {
   }
 });
 </script>
+<script>
+(function(){function medir(){var e=document.documentElement;var t=Math.max(e.scrollHeight,document.body?document.body.scrollHeight:0);try{parent.postMessage({tipo:'diario-form-altura',altura:t},'*');}catch(x){}}window.addEventListener('load',medir);window.addEventListener('resize',medir);var mo=new MutationObserver(function(){setTimeout(medir,60);});mo.observe(document.documentElement,{subtree:true,childList:true,attributes:true});setTimeout(medir,400);setTimeout(medir,1200);setTimeout(medir,2500);})();
+</script>
 </body>
 </html>
