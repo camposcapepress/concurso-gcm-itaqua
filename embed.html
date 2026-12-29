@@ -784,6 +784,8 @@ function liberarDownloads(jaCadastrado) {
   const sucesso = $('etapa-sucesso');
   sucesso.classList.add('visivel');
   sucesso.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  try{var altS=Math.max(document.documentElement.scrollHeight,document.body?document.body.scrollHeight:0);parent.postMessage({tipo:'diario-form-sucesso',altura:altS},'*');}catch(x){}
+  setTimeout(function(){try{var altS2=Math.max(document.documentElement.scrollHeight,document.body?document.body.scrollHeight:0);parent.postMessage({tipo:'diario-form-sucesso',altura:altS2},'*');}catch(x){}},350);
 }
 
 /* =====================================================================
