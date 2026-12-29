@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edital, prova e gabarito do concurso da GCM 2010 — Diário Itaquá</title>
+<meta name="description" content="Cadastre-se e acesse o edital, a prova e o gabarito do último concurso da Guarda Municipal de Itaquaquecetuba (2010).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* Paleta "Confiança e Conquista" — Diário Itaquá (idêntica à v3) */
+    --azul:#406EBE;
+    --azul-hover:#31599F;
+    --azul-institucional:#254677;
+    --nevoa:#EAF0F9;
+    --fundo:#F5F6F8;
+    --cartao:#ffffff;
+    --texto:#293340;
+    --texto-suave:#626D7C;
+    --borda:#DCE2EA;
+    --dourado:#B2873C;
+    --champagne:#FBF3DF;
+    --ambar:#78571F;
+    --erro:#B83E3E;
+    --erro-fundo:#FCEEEE;
+    --sucesso:#287553;
+    --sucesso-fundo:#EAF5EF;
+    --raio:16px;
+    --sombra:0 8px 28px rgba(37,70,119,.07);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    color:var(--texto);
+    line-height:1.5;
+    background:transparent;
+    padding:0;
+  }
+  /* ---------- Cartão (versão embutida: sem cabeçalho/rodapé da página avulsa) ---------- */
+  .cartao{
+    background:var(--cartao);
+    width:100%;
+    max-width:680px;
+    margin:0 auto;
+    border:1px solid var(--borda);
+    border-radius:16px;
+    box-shadow:var(--sombra);
+    overflow:hidden;
+  }
+  .corpo{padding:18px 16px 20px}
+  /* ---------- Topo compacto ---------- */
+  .chip-topo{
+    display:inline-block;
+    background:var(--nevoa);
+    color:var(--azul-institucional);
+    border:1px solid var(--borda);
+    font-size:.66rem;
+    font-weight:700;
+    letter-spacing:1.6px;
+    text-transform:uppercase;
+    padding:5px 12px;
+    border-radius:999px;
+    margin-bottom:10px;
+  }
+  h1{
+    font-size:1.15rem;
+    font-weight:700;
+    line-height:1.3;
+    margin-bottom:6px;
+    color:var(--azul-institucional);
+  }
+  h1 .destaque{color:var(--azul)}
+  .promessa{
+    color:var(--texto-suave);
+    font-size:.88rem;
+    line-height:1.45;
+    margin-bottom:10px;
+  }
+  .promessa strong{color:var(--texto)}
+  /* ---------- Selos de confiança (linha compacta) ---------- */
+  .selos{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    margin-bottom:12px;
+  }
+  .selo{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    background:var(--nevoa);
+    color:var(--azul-institucional);
+    border:1px solid var(--borda);
+    font-size:.68rem;
+    font-weight:600;
+    padding:4px 9px;
+    border-radius:999px;
+  }
+  .selo::before{
+    content:"\2713";
+    font-weight:800;
+    font-size:.75rem;
+    line-height:1;
+  }
+  .selo.neutro{
+    background:var(--nevoa);
+    color:var(--azul-institucional);
+    border-color:var(--borda);
+  }
+  /* ---------- Cards dos documentos (compactos) ---------- */
+  .itens{
+    list-style:none;
+    margin:0 0 14px;
+    display:grid;
+    gap:8px;
+  }
+  .itens li{
+    background:var(--cartao);
+    border:1px solid var(--borda);
+    border-radius:11px;
+    padding:9px 11px;
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+  }
+  .itens .pdf{
+    background:var(--dourado);
+    color:#fff;
+    font-size:.6rem;
+    font-weight:700;
+    letter-spacing:.6px;
+    padding:3px 6px;
+    border-radius:6px;
+    flex-shrink:0;
+    margin-top:2px;
+  }
+  .itens .doc-titulo{
+    display:block;
+    font-size:.85rem;
+    font-weight:600;
+    line-height:1.3;
+    color:var(--texto);
+  }
+  .itens .doc-meta{
+    display:block;
+    font-size:.72rem;
+    font-weight:400;
+    color:var(--texto-suave);
+    margin-top:1px;
+    line-height:1.35;
+  }
+  /* ---------- Passos em linha única ---------- */
+  .passos-linha{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:7px;
+    border:1px solid var(--borda);
+    border-radius:11px;
+    padding:8px 10px;
+    margin-bottom:14px;
+    font-size:.76rem;
+    font-weight:600;
+    color:var(--texto);
+    text-align:center;
+  }
+  .passos-linha .num{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:19px;height:19px;
+    border-radius:50%;
+    background:var(--azul);
+    color:#fff;
+    font-size:.68rem;
+    font-weight:700;
+    margin-right:4px;
+    vertical-align:-4px;
+  }
+  .passos-linha .seta{color:var(--texto-suave);font-weight:400}
+  /* ---------- Formulário ---------- */
+  .form-titulo{
+    font-size:.98rem;
+    font-weight:700;
+    margin-bottom:2px;
+    color:var(--azul-institucional);
+  }
+  .form-sub{
+    font-size:.82rem;
+    color:var(--texto-suave);
+    margin-bottom:12px;
+  }
+  .campo{margin-bottom:11px}
+  .campo label{
+    display:block;
+    font-size:.84rem;
+    font-weight:600;
+    margin-bottom:4px;
+    color:var(--texto);
+  }
+  .campo input[type="text"],
+  .campo input[type="tel"],
+  .campo input[type="email"]{
+    width:100%;
+    font-family:inherit;
+    font-size:1rem;
+    padding:11px 13px;
+    border:1.5px solid var(--borda);
+    border-radius:11px;
+    background:#fff;
+    color:var(--texto);
+    outline:none;
+    transition:border-color .15s, box-shadow .15s;
+  }
+  .campo input::placeholder{color:var(--texto-suave);opacity:.6}
+  .campo input:focus{
+    border-color:var(--azul);
+    box-shadow:0 0 0 4px rgba(64,110,190,.15);
+  }
+  .campo.com-erro input{border-color:var(--erro);background:var(--erro-fundo)}
+  .campo.com-erro input:focus{box-shadow:0 0 0 4px rgba(184,62,62,.13)}
+  .erro-msg{
+    display:none;
+    color:var(--erro);
+    font-size:.78rem;
+    font-weight:500;
+    margin-top:4px;
+  }
+  .campo.com-erro .erro-msg{display:block}
+  .ajuda{
+    color:var(--texto-suave);
+    font-size:.74rem;
+    margin-top:4px;
+  }
+  /* ---------- Checkbox LGPD ---------- */
+  .aceite{
+    display:flex;
+    gap:10px;
+    align-items:flex-start;
+    background:var(--nevoa);
+    border:1.5px solid var(--borda);
+    border-radius:11px;
+    padding:11px 12px;
+    margin-bottom:5px;
+    cursor:pointer;
+    transition:border-color .15s, background .15s;
+  }
+  .aceite:hover{border-color:var(--azul)}
+  .aceite.com-erro{border-color:var(--erro);background:var(--erro-fundo)}
+  .aceite input[type="checkbox"]{
+    width:20px;height:20px;
+    margin-top:1px;
+    flex-shrink:0;
+    accent-color:var(--azul);
+    cursor:pointer;
+  }
+  .aceite .aceite-texto{font-size:.85rem;font-weight:600;line-height:1.4;color:var(--texto)}
+  .privacidade{
+    color:var(--texto-suave);
+    font-size:.7rem;
+    line-height:1.45;
+    margin:5px 2px 12px;
+  }
+  /* ---------- Turnstile ---------- */
+  .turnstile-box{
+    display:flex;
+    justify-content:center;
+    margin:2px 0 12px;
+    min-height:65px;
+  }
+  /* ---------- Botão ---------- */
+  .botao-enviar{
+    width:100%;
+    font-family:inherit;
+    font-size:1rem;
+    font-weight:700;
+    letter-spacing:.2px;
+    color:#fff;
+    background:var(--azul);
+    border:none;
+    border-radius:11px;
+    padding:13px;
+    cursor:pointer;
+    box-shadow:0 10px 22px rgba(37,70,119,.22);
+    transition:transform .15s ease, box-shadow .15s ease, opacity .15s ease, background .15s ease;
+  }
+  .botao-enviar:hover:not(:disabled){
+    background:var(--azul-hover);
+    transform:translateY(-1px);
+    box-shadow:0 14px 26px rgba(37,70,119,.28);
+  }
+  .botao-enviar:active:not(:disabled){transform:translateY(0)}
+  .botao-enviar:disabled{opacity:.6;cursor:not-allowed;box-shadow:none}
+  .seguro{
+    text-align:center;
+    color:var(--texto-suave);
+    font-size:.72rem;
+    margin-top:9px;
+  }
+  .alerta-geral{
+    display:none;
+    border-radius:11px;
+    padding:11px 13px;
+    font-size:.85rem;
+    font-weight:500;
+    margin-bottom:12px;
+  }
+  .alerta-geral.visivel{display:block}
+  .alerta-geral.erro{background:var(--erro-fundo);color:var(--erro)}
+  .alerta-geral.info{background:var(--sucesso-fundo);color:var(--sucesso)}
+  /* ---------- Honeypot (invisível para humanos) ---------- */
+  .campo-armadilha{
+    position:absolute !important;
+    left:-9999px !important;
+    top:-9999px !important;
+    width:1px;height:1px;
+    opacity:0;
+    overflow:hidden;
+  }
+  /* ---------- Tela de sucesso ---------- */
+  .sucesso{display:none;text-align:center}
+  .sucesso.visivel{display:block}
+  .sucesso .icone{
+    width:60px;height:60px;
+    margin:4px auto 12px;
+    border-radius:50%;
+    background:var(--sucesso-fundo);
+    color:var(--sucesso);
+    font-size:1.8rem;
+    line-height:60px;
+    font-weight:700;
+  }
+  .sucesso h2{font-size:1.15rem;margin-bottom:7px;color:var(--azul-institucional)}
+  .sucesso p{color:var(--texto-suave);font-size:.9rem;margin-bottom:16px}
+  .downloads{display:grid;gap:9px;text-align:left}
+  .botao-download{
+    display:block;
+    position:relative;
+    text-decoration:none;
+    background:var(--azul);
+    color:#fff;
+    font-weight:600;
+    font-size:.95rem;
+    line-height:1.35;
+    padding:12px 40px 12px 15px;
+    border-radius:11px;
+    box-shadow:0 8px 18px rgba(37,70,119,.20);
+    transition:transform .15s ease, background .15s ease;
+  }
+  .botao-download::after{
+    content:"\2193";
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:1.1rem;
+    font-weight:700;
+    opacity:.9;
+  }
+  .botao-download:hover{background:var(--azul-hover);transform:translateY(-1px)}
+  .botao-download small{
+    display:block;
+    font-weight:400;
+    font-size:.74rem;
+    opacity:.85;
+    margin-top:2px;
+  }
+  .sucesso .nota{
+    margin-top:14px;
+    font-size:.76rem;
+    color:var(--texto-suave);
+  }
+  @media (min-width:560px){
+    .corpo{padding:22px 24px 24px}
+    h1{font-size:1.32rem}
+  }
+</style>
+</head>
+<body>
+
+<main class="cartao">
+  <div class="corpo">
+
+    <!-- ============ FORMULÁRIO (versão embutida) ============ -->
+    <section id="etapa-formulario">
+      <span class="chip-topo">Concurso Público</span>
+      <h1>O último edital da Guarda Municipal de Itaquá é de <span class="destaque">2010</span> — e ele pode te colocar na frente</h1>
+      <p class="promessa">
+        O próximo concurso da Polícia Municipal vem aí — e quem sai na frente
+        <strong>estuda pelo edital anterior</strong>. Cadastre-se grátis e acesse os três documentos oficiais de 2010:
+      </p>
+
+      <div class="selos">
+        <span class="selo">Documentos oficiais</span>
+        <span class="selo">Direto da Prefeitura</span>
+        <span class="selo neutro">Acesso gratuito</span>
+      </div>
+
+      <ul class="itens">
+        <li>
+          <span class="pdf">PDF</span>
+          <span>
+            <span class="doc-titulo">Edital de abertura de 2010</span>
+            <span class="doc-meta">Concurso nº 01/2010 · 200 vagas · cargos, salários e conteúdo programático</span>
+          </span>
+        </li>
+        <li>
+          <span class="pdf">PDF</span>
+          <span>
+            <span class="doc-titulo">Prova aplicada em 2010</span>
+            <span class="doc-meta">Caderno completo · prova de 18/07/2010 · veja o nível das questões</span>
+          </span>
+        </li>
+        <li>
+          <span class="pdf">PDF</span>
+          <span>
+            <span class="doc-titulo">Gabarito oficial</span>
+            <span class="doc-meta">Respostas oficiais da Prefeitura · corrija a prova e meça seu desempenho</span>
+          </span>
+        </li>
+      </ul>
+
+      <div class="passos-linha"><span><span class="num">1</span>Preencha</span><span class="seta">&rarr;</span><span><span class="num">2</span>Confirme</span><span class="seta">&rarr;</span><span><span class="num">3</span>Baixe os documentos</span></div>
+
+      <h2 class="form-titulo">Preencha e acesse agora</h2>
+      <p class="form-sub">Leva menos de 1 minuto. Os downloads abrem na tela seguinte.</p>
+
+      <div id="alerta-geral" class="alerta-geral erro" role="alert"></div>
+
+      <form id="form-lead" novalidate autocomplete="on">
+        <!-- Nome -->
+        <div class="campo" id="campo-nome">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Ex.: Maria da Silva"
+                 autocomplete="name" maxlength="120" required>
+          <p class="erro-msg" id="erro-nome"></p>
+        </div>
+
+        <!-- WhatsApp -->
+        <div class="campo" id="campo-whatsapp">
+          <label for="whatsapp">WhatsApp</label>
+          <input type="tel" id="whatsapp" name="whatsapp" placeholder="(11) 98765-4321"
+                 autocomplete="tel" inputmode="numeric" maxlength="15" required>
+          <p class="erro-msg" id="erro-whatsapp"></p>
+          <p class="ajuda">Somente números válidos recebem o acesso. Não enviamos spam.</p>
+        </div>
+
+        <!-- E-mail -->
+        <div class="campo" id="campo-email">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="voce@exemplo.com"
+                 autocomplete="email" maxlength="160" required>
+          <p class="erro-msg" id="erro-email"></p>
+        </div>
+
+        <!-- Honeypot anti-bot: invisível e fora do fluxo; humanos nunca preenchem -->
+        <div class="campo-armadilha" aria-hidden="true">
+          <label for="empresa">Empresa (não preencha)</label>
+          <input type="text" id="empresa" name="empresa" tabindex="-1" autocomplete="off">
+        </div>
+
+        <!-- Aceite LGPD -->
+        <label class="aceite" id="bloco-aceite">
+          <input type="checkbox" id="aceite" name="aceite">
+          <span class="aceite-texto">Aceito receber informativos e notícias do Diário Itaquá</span>
+        </label>
+        <p class="erro-msg" id="erro-aceite" style="margin:-2px 2px 8px"></p>
+        <p class="privacidade">
+          Seus dados são usados apenas para enviar os documentos e os informativos do Diário Itaquá,
+          conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). Você pode cancelar o recebimento
+          a qualquer momento. Não compartilhamos seus dados com terceiros.
+        </p>
+
+        <!-- Cloudflare Turnstile -->
+        <div class="turnstile-box" id="turnstile-container"></div>
+        <p class="erro-msg" id="erro-turnstile" style="text-align:center;margin-bottom:12px"></p>
+
+        <button type="submit" class="botao-enviar" id="botao-enviar">Quero acessar os documentos</button>
+        <p class="seguro">Cadastro seguro · Seus dados protegidos · Sem spam</p>
+      </form>
+    </section>
+
+    <!-- ============ SUCESSO / DOWNLOADS ============ -->
+    <section id="etapa-sucesso" class="sucesso" aria-live="polite">
+      <div class="icone">&#10003;</div>
+      <h2 id="sucesso-titulo">Cadastro confirmado!</h2>
+      <p id="sucesso-texto">Agora é só baixar os documentos oficiais do concurso de 2010. Bons estudos — e boa sorte no próximo concurso!</p>
+      <div class="downloads">
+        <a class="botao-download" id="dl-edital" href="#" download>
+          Baixar o Edital 2010
+          <small>Edital de abertura — Concurso Público nº 01/2010</small>
+        </a>
+        <a class="botao-download" id="dl-prova" href="#" download>
+          Baixar a Prova 2010
+          <small>Caderno de prova aplicado em 18/07/2010</small>
+        </a>
+        <a class="botao-download" id="dl-gabarito" href="#" download>
+          Baixar o Gabarito 2010
+          <small>Gabarito oficial divulgado pela Prefeitura</small>
+        </a>
+      </div>
+      <p class="nota">Guarde os arquivos: eles são a base de estudo enquanto o novo edital não sai.</p>
+    </section>
+  </div>
+</main>
+
+<!-- Cloudflare Turnstile (renderização explícita, chave plugável em CONFIG) -->
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onTurnstileLoad&render=explicit" async defer></script>
+
+<script>
+/* =====================================================================
+   CONFIGURAÇÃO — PLUGAR AQUI (ver README.md)
+   ===================================================================== */
+const CONFIG = {
+  // Endpoint REST do Supabase (projeto do Diário Itaquá)
+  SUPABASE_URL: 'https://ylvgvnmwlzsmzqsgdiwa.supabase.co',
+  SUPABASE_TABLE: 'leads_concurso',
+
+  // >>> PLUGAR: chave "anon public" do Supabase (Project Settings > API)
+  SUPABASE_ANON_KEY: 'sb_publishable_aLgBh5Z4WIC_tF2ehdP6vg_5cmpGCI0',
+
+  // >>> PLUGAR: site key do Cloudflare Turnstile
+  TURNSTILE_SITE_KEY: '0x4AAAAAAHHAA7SjAhCCtE7z',
+
+  // >>> PLUGAR: URLs finais de hospedagem dos PDFs
+  PDF_EDITAL_URL:   'https://ylvgvnmwlzsmzqsgdiwa.supabase.co/storage/v1/object/public/concurso-gcm-2010/edital-gcm-itaqua-2010-jcconcursos.pdf',
+  PDF_PROVA_URL:    'https://ylvgvnmwlzsmzqsgdiwa.supabase.co/storage/v1/object/public/concurso-gcm-2010/prova-gcm-itaqua-2010.pdf',
+  PDF_GABARITO_URL: 'https://ylvgvnmwlzsmzqsgdiwa.supabase.co/storage/v1/object/public/concurso-gcm-2010/gabarito-gcm-itaqua-2010.pdf',
+
+  // Tempo mínimo (ms) entre abrir a página e enviar — abaixo disso é bot
+  TEMPO_MINIMO_MS: 3000
+};
+
+/* =====================================================================
+   ESTADO
+   ===================================================================== */
+const paginaAbertaEm = Date.now();
+let turnstileToken = '';
+let enviando = false;
+
+const $ = (id) => document.getElementById(id);
+const form        = $('form-lead');
+const campoNome   = $('campo-nome');
+const campoZap    = $('campo-whatsapp');
+const campoEmail  = $('campo-email');
+const blocoAceite = $('bloco-aceite');
+const alertaGeral = $('alerta-geral');
+const botaoEnviar = $('botao-enviar');
+
+/* =====================================================================
+   TURNSTILE
+   ===================================================================== */
+function onTurnstileLoad() {
+  if (!window.turnstile) return;
+  window.turnstile.render('#turnstile-container', {
+    sitekey: CONFIG.TURNSTILE_SITE_KEY,
+    callback: function (token) {
+      turnstileToken = token;
+      limparErro($('erro-turnstile'), null);
+    },
+    'expired-callback': function () {
+      turnstileToken = '';
+      mostrarErro($('erro-turnstile'), null, 'A verificação expirou. Aguarde ela recarregar e tente de novo.');
+    },
+    'error-callback': function () {
+      turnstileToken = '';
+      mostrarErro($('erro-turnstile'), null, 'Não foi possível carregar a verificação anti-robô. Recarregue a página.');
+    }
+  });
+}
+
+/* =====================================================================
+   HELPERS DE ERRO
+   ===================================================================== */
+function mostrarErro(elErro, campo, msg) {
+  elErro.textContent = msg;
+  elErro.style.display = 'block';
+  if (campo) campo.classList.add('com-erro');
+}
+function limparErro(elErro, campo) {
+  elErro.textContent = '';
+  elErro.style.display = 'none';
+  if (campo) campo.classList.remove('com-erro');
+}
+function mostrarAlerta(msg, tipo) {
+  alertaGeral.textContent = msg;
+  alertaGeral.className = 'alerta-geral visivel ' + (tipo || 'erro');
+  alertaGeral.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+function esconderAlerta() {
+  alertaGeral.className = 'alerta-geral erro';
+  alertaGeral.textContent = '';
+}
+
+/* =====================================================================
+   VALIDAÇÃO — NOME
+   - mínimo 2 palavras (nome e sobrenome)
+   - só letras (acentos ok), espaços e apóstrofo/hífen internos
+   ===================================================================== */
+function validarNome(bruto) {
+  const nome = (bruto || '').trim().replace(/\s+/g, ' ');
+  if (!nome) return { ok: false, msg: 'Digite seu nome completo.' };
+  if (!/^[\p{L}][\p{L}\s'.-]*$/u.test(nome)) {
+    return { ok: false, msg: 'O nome deve conter apenas letras.' };
+  }
+  const particulas = ['de', 'da', 'do', 'das', 'dos', 'e'];
+  const palavras = nome.split(' ');
+  if (palavras.length < 2) {
+    return { ok: false, msg: 'Digite nome e sobrenome.' };
+  }
+  const palavraValida = palavras.every(p =>
+    p.length >= 2 || particulas.includes(p.toLowerCase())
+  );
+  if (!palavraValida) {
+    return { ok: false, msg: 'Digite nome e sobrenome completos, sem abreviações.' };
+  }
+  if (nome.replace(/\s/g, '').length < 5) {
+    return { ok: false, msg: 'Digite nome e sobrenome completos.' };
+  }
+  return { ok: true, valor: nome };
+}
+
+/* =====================================================================
+   VALIDAÇÃO — WHATSAPP
+   - 11 dígitos (DDD + 9 + 8 dígitos)
+   - DDD na lista oficial
+   - nono dígito obrigatoriamente 9 (celular)
+   - rejeita repetições e sequências óbvias
+   ===================================================================== */
+const DDDS_VALIDOS = new Set([
+  11,12,13,14,15,16,17,18,19,
+  21,22,24,27,28,
+  31,32,33,34,35,37,38,
+  41,42,43,44,45,46,47,48,49,
+  51,53,54,55,
+  61,62,63,64,65,66,67,68,69,
+  71,73,74,75,77,79,
+  81,82,83,84,85,86,87,88,89,
+  91,92,93,94,95,96,97,98,99
+]);
+
+function mascaraWhatsApp(valor) {
+  const d = (valor || '').replace(/\D/g, '').slice(0, 11);
+  if (d.length === 0) return '';
+  if (d.length <= 2) return '(' + d;
+  if (d.length <= 7) return '(' + d.slice(0, 2) + ') ' + d.slice(2);
+  return '(' + d.slice(0, 2) + ') ' + d.slice(2, 7) + '-' + d.slice(7);
+}
+
+function validarWhatsApp(bruto) {
+  const d = (bruto || '').replace(/\D/g, '');
+  if (!d) return { ok: false, msg: 'Digite seu WhatsApp com DDD.' };
+  if (d.length !== 11) {
+    return { ok: false, msg: 'O WhatsApp deve ter 11 números: DDD + celular (ex.: 11 98765-4321).' };
+  }
+  const ddd = parseInt(d.slice(0, 2), 10);
+  if (!DDDS_VALIDOS.has(ddd)) {
+    return { ok: false, msg: 'DDD inválido. Confira o código da sua cidade.' };
+  }
+  if (d[2] !== '9') {
+    return { ok: false, msg: 'Celular de WhatsApp começa com 9 depois do DDD.' };
+  }
+  const numero = d.slice(2); // 9 dígitos do celular
+  // Todos os dígitos iguais (ex.: 99999-9999)
+  if (/^(\d)\1+$/.test(d)) {
+    return { ok: false, msg: 'Esse número não parece válido. Confira e tente de novo.' };
+  }
+  // Parte do assinante toda repetida (ex.: 98888-8888, 99999-9999)
+  if (/^(\d)\1+$/.test(numero.slice(1))) {
+    return { ok: false, msg: 'Esse número não parece válido. Confira e tente de novo.' };
+  }
+  // Sequências crescentes/decrescentes óbvias (ex.: 98123-4567, 99876-5432)
+  if ('0123456789'.includes(numero) || '9876543210'.includes(numero)) {
+    return { ok: false, msg: 'Esse número não parece válido. Confira e tente de novo.' };
+  }
+  // Padrão de 2 dígitos repetidos (ex.: 98989-8989)
+  if (/^(\d\d)\1{3}\d?$/.test(numero)) {
+    return { ok: false, msg: 'Esse número não parece válido. Confira e tente de novo.' };
+  }
+  // Clássicos fictícios
+  const ficticios = ['900000000', '911111111', '999999999', '988888888'];
+  if (ficticios.includes(numero)) {
+    return { ok: false, msg: 'Esse número não parece válido. Confira e tente de novo.' };
+  }
+  return { ok: true, valor: d };
+}
+
+/* =====================================================================
+   VALIDAÇÃO — E-MAIL
+   - sintaxe rigorosa
+   - rejeita domínios descartáveis conhecidos
+   ===================================================================== */
+const DOMINIOS_DESCARTAVEIS = new Set([
+  'mailinator.com', 'guerrillamail.com', 'guerrillamailblock.com',
+  'tempmail.com', 'temp-mail.org', '10minutemail.com', 'throwawaymail.com',
+  'yopmail.com', 'getnada.com', 'trashmail.com', 'fakeinbox.com',
+  'maildrop.cc', 'mohmal.com', 'sharklasers.com', 'dispostable.com',
+  'mailnesia.com', 'mintemail.com', 'spamgourmet.com', 'mytemp.email',
+  'emailondeck.com', 'tempmailo.com', 'mailcatch.com', 'tempinbox.com',
+  'mailnull.com', 'spambox.us', 'incognitomail.org', 'anonymbox.com'
+]);
+
+function validarEmail(bruto) {
+  const email = (bruto || '').trim().toLowerCase();
+  if (!email) return { ok: false, msg: 'Digite seu e-mail.' };
+  if (email.length > 160) return { ok: false, msg: 'E-mail muito longo. Confira e tente de novo.' };
+
+  const partes = email.split('@');
+  if (partes.length !== 2) return { ok: false, msg: 'E-mail inválido. Confira o endereço digitado.' };
+  const [local, dominio] = partes;
+
+  // Parte local: caracteres válidos, sem ponto no início/fim, sem pontos seguidos
+  if (!/^[a-z0-9._%+-]+$/.test(local) ||
+      local.startsWith('.') || local.endsWith('.') || local.includes('..')) {
+    return { ok: false, msg: 'E-mail inválido. Confira o endereço digitado.' };
+  }
+  // Domínio: rótulos válidos + TLD de pelo menos 2 letras
+  if (!/^[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/.test(dominio) ||
+      dominio.includes('..') ||
+      dominio.split('.').some(r => r.startsWith('-') || r.endsWith('-'))) {
+    return { ok: false, msg: 'E-mail inválido. Confira o endereço digitado.' };
+  }
+  if (DOMINIOS_DESCARTAVEIS.has(dominio)) {
+    return { ok: false, msg: 'Use um e-mail permanente — endereços temporários não são aceitos.' };
+  }
+  return { ok: true, valor: email };
+}
+
+/* =====================================================================
+   MÁSCARA + VALIDAÇÃO AO SAIR DO CAMPO
+   ===================================================================== */
+const inputZap = $('whatsapp');
+inputZap.addEventListener('input', () => {
+  inputZap.value = mascaraWhatsApp(inputZap.value);
+  limparErro($('erro-whatsapp'), campoZap);
+});
+inputZap.addEventListener('blur', () => {
+  if (!inputZap.value) return;
+  const r = validarWhatsApp(inputZap.value);
+  if (!r.ok) mostrarErro($('erro-whatsapp'), campoZap, r.msg);
+});
+
+$('nome').addEventListener('blur', () => {
+  const el = $('nome');
+  if (!el.value) return;
+  const r = validarNome(el.value);
+  if (!r.ok) mostrarErro($('erro-nome'), campoNome, r.msg);
+  else limparErro($('erro-nome'), campoNome);
+});
+$('nome').addEventListener('input', () => limparErro($('erro-nome'), campoNome));
+
+$('email').addEventListener('blur', () => {
+  const el = $('email');
+  if (!el.value) return;
+  const r = validarEmail(el.value);
+  if (!r.ok) mostrarErro($('erro-email'), campoEmail, r.msg);
+  else limparErro($('erro-email'), campoEmail);
+});
+$('email').addEventListener('input', () => limparErro($('erro-email'), campoEmail));
+
+$('aceite').addEventListener('change', () => {
+  limparErro($('erro-aceite'), null);
+  blocoAceite.classList.remove('com-erro');
+});
+
+/* =====================================================================
+   TELA DE SUCESSO / DOWNLOADS
+   ===================================================================== */
+function liberarDownloads(jaCadastrado) {
+  $('dl-edital').href   = CONFIG.PDF_EDITAL_URL;
+  $('dl-prova').href    = CONFIG.PDF_PROVA_URL;
+  $('dl-gabarito').href = CONFIG.PDF_GABARITO_URL;
+
+  if (jaCadastrado) {
+    $('sucesso-titulo').textContent = 'Você já estava na nossa base!';
+    $('sucesso-texto').textContent =
+      'Este WhatsApp já tinha cadastro — sem problema: os documentos estão liberados para você baixar de novo. Bons estudos!';
+  }
+  $('etapa-formulario').style.display = 'none';
+  const sucesso = $('etapa-sucesso');
+  sucesso.classList.add('visivel');
+  sucesso.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+/* =====================================================================
+   ENVIO
+   ===================================================================== */
+form.addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  if (enviando) return;
+  esconderAlerta();
+
+  /* --- Anti-bot 1: honeypot (humano nunca preenche) --- */
+  if ($('empresa').value.trim() !== '') {
+    mostrarAlerta('Não foi possível concluir o cadastro. Recarregue a página e tente novamente.');
+    return;
+  }
+
+  /* --- Anti-bot 2: tempo mínimo de preenchimento --- */
+  if (Date.now() - paginaAbertaEm < CONFIG.TEMPO_MINIMO_MS) {
+    mostrarAlerta('Calma! Preencha seus dados e toque no botão novamente.');
+    return;
+  }
+
+  /* --- Validações de campo --- */
+  const nome = validarNome($('nome').value);
+  if (!nome.ok) {
+    mostrarErro($('erro-nome'), campoNome, nome.msg);
+    $('nome').focus();
+    return;
+  }
+  limparErro($('erro-nome'), campoNome);
+
+  const zap = validarWhatsApp(inputZap.value);
+  if (!zap.ok) {
+    mostrarErro($('erro-whatsapp'), campoZap, zap.msg);
+    inputZap.focus();
+    return;
+  }
+  limparErro($('erro-whatsapp'), campoZap);
+
+  const email = validarEmail($('email').value);
+  if (!email.ok) {
+    mostrarErro($('erro-email'), campoEmail, email.msg);
+    $('email').focus();
+    return;
+  }
+  limparErro($('erro-email'), campoEmail);
+
+  /* --- Aceite obrigatório --- */
+  if (!$('aceite').checked) {
+    mostrarErro($('erro-aceite'), null, 'Para acessar os documentos, é preciso aceitar receber os informativos do Diário Itaquá.');
+    blocoAceite.classList.add('com-erro');
+    blocoAceite.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    return;
+  }
+
+  /* --- Anti-bot 3: token do Turnstile --- */
+  if (!turnstileToken) {
+    mostrarErro($('erro-turnstile'), null, 'Complete a verificação "Não sou um robô" antes de continuar.');
+    $('turnstile-container').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    return;
+  }
+
+  /* --- POST no Supabase (REST / PostgREST) --- */
+  enviando = true;
+  botaoEnviar.disabled = true;
+  botaoEnviar.textContent = 'Enviando...';
+
+  const payload = {
+    nome: nome.valor,
+    whatsapp: '55' + zap.valor,       // normalizado p/ o banco: 55 + DDD + número (13 dígitos)
+    email: email.valor,
+    consentimento: true,
+    origem: 'concurso-gcm-2010',
+    turnstile_token: turnstileToken   // validado no servidor pela Edge Function
+  };
+
+  try {
+    const resp = await fetch(
+      CONFIG.SUPABASE_URL + '/functions/v1/lead-concurso',
+      {
+        method: 'POST',
+        headers: {
+          'apikey': CONFIG.SUPABASE_ANON_KEY,
+          'Authorization': 'Bearer ' + CONFIG.SUPABASE_ANON_KEY,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(payload)
+      }
+    );
+
+    // A função responde em JSON: { ok: true } ou { ok: true, duplicado: true }
+    let corpo = null;
+    try { corpo = await resp.json(); } catch (e) { /* corpo vazio */ }
+
+    if (corpo && corpo.ok === true) {
+      // duplicado = já era da base: mensagem amigável e libera mesmo assim
+      liberarDownloads(corpo.duplicado === true);
+      return;
+    }
+
+    mostrarAlerta('Algo deu errado no envio. Confira sua conexão e tente novamente.');
+  } catch (e) {
+    mostrarAlerta('Sem conexão no momento. Confira sua internet e tente novamente.');
+  } finally {
+    enviando = false;
+    botaoEnviar.disabled = false;
+    botaoEnviar.textContent = 'Quero acessar os documentos';
+    // Token do Turnstile é de uso único: reseta para uma eventual nova tentativa
+    if (window.turnstile) {
+      try { window.turnstile.reset('#turnstile-container'); } catch (e) { /* ok */ }
+      turnstileToken = '';
+    }
+  }
+});
+</script>
+</body>
+</html>
